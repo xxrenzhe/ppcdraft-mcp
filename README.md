@@ -4,8 +4,13 @@
 [![License](https://img.shields.io/badge/License-Apache--2.0-blue?style=flat-square)](./LICENSE)
 [![Node](https://img.shields.io/badge/Node-%3E%3D20-339933?style=flat-square)](https://nodejs.org)
 [![Transport](https://img.shields.io/badge/MCP-Streamable%20HTTP%20%2B%20stdio-0f172a?style=flat-square)](https://ppcdraft.com/docs)
+[![Glama MCP Server](https://glama.ai/mcp/servers/@xxrenzhe/ppcdraft-mcp/badge)](https://glama.ai/mcp/servers/@xxrenzhe/ppcdraft-mcp)
 
 Run **Google Search Ads** from **Claude Desktop, ChatGPT, Cursor, Claude Code, Codex, and OpenClaw** — with unlimited read-only audits and a strict **Draft-First approval wall** so an LLM can never accidentally burn your ad budget.
+
+### Browse & Test on Glama
+
+You can browse this server's tools, inspect its quality score on [Glama MCP Servers](https://glama.ai/mcp/servers/@xxrenzhe/ppcdraft-mcp), and test requests online using [Glama MCP Inspector](https://glama.ai/mcp/inspector).
 
 ---
 
