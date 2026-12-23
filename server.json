@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.xxrenzhe/ppcdraft-mcp",
+  "description": "Draft-First Google Search Ads MCP Server for Claude, ChatGPT, Cursor, Claude Code, and OpenClaw. Unlimited read-only audits, URL-to-RSA drafting, and human approval before any spend.",
+  "version": "1.0.0",
+  "websiteUrl": "https://ppcdraft.com",
+  "repository": {
+    "url": "https://github.com/xxrenzhe/ppcdraft-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://ppcdraft.com/api/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "ppcdraft-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

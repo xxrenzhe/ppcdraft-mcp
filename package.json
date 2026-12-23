@@ -1,0 +1,43 @@
+{
+  "name": "ppcdraft-mcp",
+  "version": "1.0.0",
+  "description": "Draft-First Google Search Ads MCP Server for Claude, ChatGPT, Cursor, Claude Code, Codex, and OpenClaw — unlimited read-only audits, PAUSED-by-default campaign drafts, and zero tool-call anxiety.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "mcpName": "io.github.xxrenzhe/ppcdraft-mcp",
+  "bin": {
+    "ppcdraft-mcp": "./bin/ppcdraft-mcp.mjs"
+  },
+  "files": [
+    "bin/",
+    "server.json",
+    "smithery.yaml",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "google-ads",
+    "google-ads-mcp",
+    "ppc",
+    "sem",
+    "claude",
+    "chatgpt",
+    "cursor",
+    "claude-code",
+    "openclaw"
+  ],
+  "homepage": "https://ppcdraft.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xxrenzhe/ppcdraft-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/xxrenzhe/ppcdraft-mcp/issues"
+  }
+}
