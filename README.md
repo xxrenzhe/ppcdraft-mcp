@@ -17,7 +17,7 @@ Streamable HTTP, sign-in with OAuth. No API key and nothing to install.
 ## Start
 
 1. Sign in at [ppcdraft.com](https://ppcdraft.com) and connect the Google login that opens your Google Ads accounts.
-2. Choose the accounts that PPCDraft may read. Your assistant reads no others.
+2. Choose the accounts that PPCDraft may read, or open every account under a manager account at once. Your assistant reads no others.
 3. Add `https://ppcdraft.com/mcp` to your assistant, as below, and sign in.
 4. Ask: **"Which of my Google Ads accounts need me today?"**
 
