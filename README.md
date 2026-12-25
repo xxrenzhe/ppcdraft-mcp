@@ -87,10 +87,10 @@ Add a remote MCP server and paste the address. Some apps call it a custom connec
 
 ## The tools
 
-32 tools. None of them can apply a change, put one back, send anything or pay. A person does that on the website.
+34 tools. None of them can apply a change, put one back, send anything or pay. A person does that on the website.
 
 <details>
-<summary><b>Look and check</b> (19)</summary>
+<summary><b>Look and check</b> (21)</summary>
 
 | Tool | What it does |
 |---|---|
@@ -106,6 +106,8 @@ Add a remote MCP server and paste the address. Some apps call it a custom connec
 | `check_google_ads_advice` | Tests advice from a client, an audit or a Google rep on your own numbers, and saves the answer |
 | `list_google_ads_advice` | Advice that was checked before, and Google's own recommendations |
 | `get_google_ads_results` | What came of earlier changes |
+| `get_google_ads_keyword_volumes` | How often keywords are searched and what a click may cost, from Google Keyword Planner |
+| `get_google_ads_keyword_ideas` | Keywords the account does not have yet, from Google Keyword Planner |
 | `find_google_ads_places` | Cities, states and other places, for drafts |
 | `read_landing_page` | The text of a web page |
 | `list_google_ads_changes` | What was drafted, applied, put back or dismissed, and by whom |
