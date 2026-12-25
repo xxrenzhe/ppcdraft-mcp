@@ -5,6 +5,22 @@
   "description": "Checks your Google Ads accounts every night and drafts changes that you apply on the web.",
   "version": "2.0.0",
   "websiteUrl": "https://ppcdraft.com",
+  "icons": [
+    {
+      "src": "https://ppcdraft.com/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    },
+    {
+      "src": "https://ppcdraft.com/icon-180.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
+    }
+  ],
   "repository": {
     "url": "https://github.com/xxrenzhe/ppcdraft-mcp",
     "source": "github"
