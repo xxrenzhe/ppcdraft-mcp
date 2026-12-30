@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.xxrenzhe/ppcdraft-mcp",
   "title": "PPCDraft",
-  "description": "Checks your Google Ads accounts every night and drafts changes that you apply on the web.",
-  "version": "2.0.0",
+  "description": "Free nightly checks for up to 50 Google Ads accounts per team. AI drafts changes. You press Apply.",
+  "version": "2.0.1",
   "websiteUrl": "https://ppcdraft.com",
   "icons": [
     {
