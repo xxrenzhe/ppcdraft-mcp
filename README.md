@@ -1,8 +1,10 @@
-# PPCDraft: a Google Ads MCP server that drafts, and you apply
+# PPCDraft | Free Google Ads MCP server and Skill
 
-Ask your AI assistant about your Google Search ads, and let it prepare the changes. **Nothing changes in Google Ads until you press Apply** on [ppcdraft.com](https://ppcdraft.com).
+**Free for up to 50 Google Ads accounts per team.** No subscription or card. [Check the current limits](https://ppcdraft.com/pricing).
 
-PPCDraft also checks your accounts every night, and mails you when something is wrong. It is made for freelancers and agencies that look after several Google Ads accounts.
+PPCDraft checks Google Search campaigns overnight and emails you when a client needs attention.
+
+Ask your AI assistant to explain a spending increase or draft a fix. **A person must press Apply on [ppcdraft.com](https://ppcdraft.com) before a draft changes your ads.**
 
 ![PPCDraft](./ppcdraft.png)
 
@@ -19,7 +21,11 @@ Streamable HTTP, sign-in with OAuth. No API key and nothing to install.
 1. Sign in at [ppcdraft.com](https://ppcdraft.com) and connect the Google login that opens your Google Ads accounts.
 2. Choose the accounts that PPCDraft may read, or open every account under a manager account at once. Your assistant reads no others.
 3. Add `https://ppcdraft.com/mcp` to your assistant, as below, and sign in.
-4. Ask: **"Which of my Google Ads accounts need me today?"**
+4. Ask **“Which of my Google Ads accounts need me today?”**
+
+Google approved PPCDraft’s OAuth request for the Google Ads scope. Google asks for edit access when you connect.
+
+In each account’s **Limits**, set **Assistants may** to **Read only** for analysis or **Read and draft** for proposed changes.
 
 ## Add it to your assistant
 
@@ -74,20 +80,25 @@ openclaw mcp login ppcdraft
 
 Add a remote MCP server and paste the address. Some apps call it a custom connector. If it asks, choose Streamable HTTP and OAuth. When you are signed in, the Assistants page of PPCDraft has steps for more apps, such as Gemini, Perplexity, Grok, Manus and Devin Desktop.
 
-## What you can ask
+## Optional Google Ads Skill and five read-only checks
 
-- Does any client go over budget this month?
-- This client got no leads since last week. What happened?
-- Which searches cost money and bring nothing?
-- Would the negative keyword "free" have cost us any leads?
-- Do the ads still promise things that the website no longer says?
-- The client wrote: block "school" and switch tablets off. Is she right?
-- What did Google change in this account by itself?
-- Write a better ad for this page, and only claim what the page says.
+Download the [Google Ads Skill](https://ppcdraft.com/skills/ppcdraft/SKILL.md), save it as `ppcdraft/SKILL.md` in your assistant’s skills directory and reload skills.
+
+The Skill can review a redacted search terms CSV. The file grants no account access. [Connect with MCP](https://ppcdraft.com/help#assistant) to use your account data.
+
+If your MCP client supports prompts, choose a check below. You can also ask in plain English.
+
+| Prompt | Example question |
+|---|---|
+| `morning-check` | Which clients need attention today? Who could exceed their monthly budget? |
+| `spend-change` | How much of the extra spend came from more clicks and how much from higher prices per click? |
+| `conversion-check` | Clicks stayed steady but leads dropped. What should I check first? |
+| `negative-risk` | Which past searches would “free” have blocked in each campaign? Did any convert? |
+| `ad-message-match` | Which ads promise something the landing page no longer mentions? |
 
 ## The tools
 
-34 tools. None of them can apply a change, put one back, send anything or pay. A person does that on the website.
+PPCDraft offers 34 tools. Your assistant cannot apply changes, put them back or send reports. A person controls those actions on the website.
 
 <details>
 <summary><b>Look and check</b> (21)</summary>
@@ -97,7 +108,7 @@ Add a remote MCP server and paste the address. Some apps call it a custom connec
 | `list_google_ads_accounts` | The accounts you opened, with their goals and limits |
 | `list_google_ads_problems` | Which accounts need somebody today, and why |
 | `get_google_ads_problem` | One problem step by step: where it breaks and the likely cause |
-| `get_google_ads_overview` | Cost, clicks, conversions and ROAS, against the days before |
+| `get_google_ads_overview` | Compare periods and use `explain_cost` to split a spending change into click volume and cost per click |
 | `get_google_ads_report` | Campaigns, keywords, search terms, ads, places, hours, devices, recent changes |
 | `check_google_ads_account` | An audit of one account |
 | `check_google_ads_month` | Where the month ends, and what a day may cost to stay in budget |
@@ -146,21 +157,23 @@ Add a remote MCP server and paste the address. Some apps call it a custom connec
 3. You tick the lines you want and press Apply. If somebody changed the same thing since, nothing is applied.
 4. PPCDraft reads Google Ads again to see that the change is there.
 
-Most changes go back with one press. A new campaign starts paused, and you remove it in Google Ads. A draft can be applied for 7 days.
+You have 7 days to apply a draft. For most changes, open the change in PPCDraft and press **Put back** to restore the previous value.
+
+New campaigns start paused. To remove one, use Google Ads. [See what Put back can restore](https://ppcdraft.com/help#put-back).
 
 ## What it does not do
 
 - Search campaigns only. It does not change Performance Max, Shopping, Display or video campaigns.
 - It sees only the conversions that Google Ads counts.
 - Google limits what PPCDraft may read in a day. When that runs out, an account waits, and its page says so.
-- Google has not verified the app yet, so it shows a warning when you connect Google Ads, and limits how many people can.
-- It is new: it opened on December 24, 2026. Read each draft before you press Apply.
 
 ## Price
 
-One Google Ads account is free, with no time limit and no card. Up to 25 accounts cost $99 a month, for your whole team, and you get all your money back within 30 days of your first payment. [All sizes](https://ppcdraft.com/pricing)
+As of December 30, 2026, [all PPCDraft features are free](https://ppcdraft.com/pricing) for up to 50 Google Ads accounts per team. Ten accounts cost $0.
 
-The AI is not included: you use the assistant you already have.
+Manager accounts do not count toward the limit. A team can send up to 60 client report emails per day.
+
+Google Ads spend and any AI provider fees are separate. [Refund terms for past payments](https://ppcdraft.com/refunds) still apply.
 
 ## This repository
 
